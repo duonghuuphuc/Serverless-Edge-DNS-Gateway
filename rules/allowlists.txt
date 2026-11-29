@@ -25,6 +25,8 @@ preview.page.link
 cdn.perfops.net
 ip-api.com
 ipwho.is
+api.ipapi.is
+freeipapi.com
 3gppnetwork.org
 ipv4only.arpa
 plex.direct
